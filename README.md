@@ -1,5 +1,5 @@
 # Olá, eu sou Ryan Lopes Martins 👋
-[![HTB]("https://htb-experience-prod-public-storage.s3.amazonaws.com/assets/ranks/backgrounds/beginner.svg";)]()
+[![HTB]("https://htb-experience-prod-public-storage.s3.amazonaws.com/assets/ranks/svg/rank_beginner.svg")]()
 
 🎓 Estudante de Segurança da Informação
 
